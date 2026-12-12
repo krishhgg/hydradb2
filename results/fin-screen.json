@@ -1,0 +1,2823 @@
+{
+ "summary": {
+  "total": 200,
+  "eligible": 200,
+  "documents": 152,
+  "counts": {
+   "vector": 124,
+   "adjacent": 100,
+   "nearest": 126,
+   "flat": 118,
+   "graph": 103,
+   "shuffle": 110,
+   "table": 122
+  },
+  "control": "nearest",
+  "interval": [
+   -0.17258883248730963,
+   -0.05825242718446602
+  ]
+ },
+ "observations": [
+  {
+   "doc": "cc971e3cbc0c3e34f13ef23f3adddc029e423249e8cc47c380d3861ec0fec032",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "d660ebead6c63a886e6a801cb83478cf39bc284b07245683cbdce366cce89323",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 36,
+   "eligible": true
+  },
+  {
+   "doc": "7c9ae6ad84d6460030b87e61413bfd4b51b8baf71eacaf369de5ae06c8334f46",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "1fd20e0a55f4e704e8e51cf54759200a9f8aa91f8432f3cfe4f6d5a3b704166c",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "843680210e92f728b650d1a49ac0fb05ad25f99e9b686a26c1db1554fc27396b",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "a61027382c474043b09c6e00f03c9af09114b098ef09340a11ed73a1a39e7221",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "b67a52f7747dfbfa5867b67b322c608527aac09f1987c2d1e787c031904fa242",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "49ea8bf4e237f8d7d434eb732ac7e9ce35ee149d0abdf40d1b7c587551741b32",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "2e89f793f583df7e9f53b206c820c008edd226816f9e1ad5674365ab5b6bdb0b",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "980711d7f6f02ce052422eb88f818f15480993916181ab2133beba762651efd4",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "6ac4d3893b1d8b767aaffa136c35a39955d3c4d097a44294f4cda1e7d38caf9e",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "85550140ff223bd66e6e70be8922326ca40a9f2213fd0d7d79ef51b97c2a88b0",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 5,
+   "eligible": true
+  },
+  {
+   "doc": "ef79b54db5acd94282c7b4fdfd8fc44a092d441884005dc50e9b28cc0adffc6b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "02fc1f16764e06d8d1406f25c16933e1e82f8c9473700d5fb0194ad82b1124e2",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "19c5da311b8fe6ceea00b815ca2b960093a2300a071968671dc35b0cc6f4aa14",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "e8fa74206ca8dbf35ad7913f732e056f0f7ad9dd106c449acd3d31b190fcd4ae",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "6446500968275e76f5a1844433a369cf369b1d0a309ae816306d77caf13bc36b",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "2f82630cfe0e7a8dab10e937aab1db2e5c06ecc1245ad185acfe88a5007d1942",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "3e1ac4da1677c411b9e3607829c7690358c6e7ff8bdfc16fa532d7b89d1500c8",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "ff103ac3d0e6583fb88a14a17c45aa22ea9f767b8cde64be72ae49f312ad3bfa",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "86e7f5d568200b360c2aca780cf46808256dfb6b315bc7b8f71099611fc4cb21",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "f7fae6666ad36e14413f9af26c375daff35999b991a0a40081ef62ca8d1a8bfa",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "87b241496ea0b2499c63dff68c0ec5abd17ece8f73edf7c549f655fbe37910c1",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "c1cb420247d5e3d570d19d2aa63158ef206761dbd0d4286e92a6c2bb4e6c26fa",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "bf6ae7a23ca5009bf67dc64ace48b071334268d80333c5ccf46075f3b2c6d4ee",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "c8659b67f61bac82cbb603db9a99c3d2b9a8424e95a32f3ef13fcad46f4692df",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "7cb9c901be86370f3b4fd034706d156b42937b9f5ad778c4d57b1164f097e21d",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "af52d4d29080ecca33ceee310e2126174aa039841544a3e238e3dcfad0d222b0",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "f9a1bdbe1d02304d07e080a9ac1cab07a65104e99a7c8519159225b353686566",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "83f552eb4f7a670e8e3a62a84cf7d48ba03426879b543838ad29d8d3adb6f856",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 24,
+   "eligible": true
+  },
+  {
+   "doc": "33e6c54409100d31ccd32f706329d8626e924e005cc9d81337d0f2598fa55b54",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "3d22eb0da57ead400575e220e1cd1a301ba9ebe3fb31a74f016d9dabe078f085",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 28,
+   "eligible": true
+  },
+  {
+   "doc": "92888cbb6cfc14e5bb46e5cda17c5fb77e9c4e5b20e3ef02180becc5e0405540",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "ad3766fbfb4fbe024cf5124b08027c39975efc7d95d17e2798f87c2a86a3869e",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "8a877b70c051cf791ceb29699f90dd6c465796e7d5fb724fc04f51023b45d01e",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "51e0e39a75e6ebf1869045fe15225e2bafa45f0561f3f83ff83d760f46a229c2",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "56c75c633d44b983035530a02c613b092ecc5dbfbbce8d924954af0b46032bc7",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 7,
+   "eligible": true
+  },
+  {
+   "doc": "facc9fb0e4775aff6a071ac47d4c95140c952dbde0a3c0629abcd813b025d45f",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 36,
+   "eligible": true
+  },
+  {
+   "doc": "bc8a28c607b794cb70b3499a69e5862ddd63c2b952420e05ac3e0e86a776c212",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "cf0622ab378a8a5b2caeb087524fc52fecc55f7229f400712390681a653eb537",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "5d249c5ae070adc733ea73ba0a773463c72007be4edf40dc988ea0ea9c3efd4e",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "2add39a274c7adc22fa3375416fa5f517593e7055155ff1766882af9ad9a5463",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "bc8a28c607b794cb70b3499a69e5862ddd63c2b952420e05ac3e0e86a776c212",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "360965477e3acb6b00cc43b190e9e3da8586e6d4e7b1da9c8d82f9702b3dd483",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "af52d4d29080ecca33ceee310e2126174aa039841544a3e238e3dcfad0d222b0",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "32d0ea6de6cfb351d115e1d8ca380eeecddb302c4b6949585e46d4271575aee6",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "5e71a76014a3b2cf71d7f47fa1f8b109ddc53b75706c296759b191edf863cb77",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "432a04c3e9db9e99b4fec950e1d4acb534c4a8fdfe2d07f13a2fa6306d42ab2a",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "ffd9486142389e8de01b01630a0aaaea538ef0d0cf3d08121e93cdda8860315f",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "3a2d03dace023e69c464b5740b642562cf8e751fb08e701f18229085783af5ac",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 22,
+   "eligible": true
+  },
+  {
+   "doc": "9f41589e273f52ef0194de15a3bd98ae1dc8d9c4c4a0fbd8654d9954d8f0bbdc",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "a5f431ea5442822c2a27b590355f54d86388772319ea8c4208dc688f24e51b47",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "cf0622ab378a8a5b2caeb087524fc52fecc55f7229f400712390681a653eb537",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "73137382912bdb950337e868c8b85c6d4ba02c92191654f607fd7e3e7e7c06c9",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "c8635182f8216ee7db3697deec3377c64a26c9a4a2839d0bcfe01aa9ca2aae13",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "61e187921b8398b9d16fdb4b538434697d1f9c2eb46c1860bb76cca61aeb77f2",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 22,
+   "eligible": true
+  },
+  {
+   "doc": "1bfdda0fbca4fe196c460bc9602387adbb8f77aabae1e41ca8f5d8ce2cf181f3",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "7119a9d8e2ce67be121496491911237fbec49363b933da5e658369c0a3a129df",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "6534b44386fc596112e5682048f5e19e885c7b62f9156ceac0f4a8bcd360c2de",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "6446500968275e76f5a1844433a369cf369b1d0a309ae816306d77caf13bc36b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "9b41950d63a7cd8e7af528f8c85657b3dafa95b8a089105753b2387b5e362cd5",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "d6af1946d0b36c53ad4727671817278ebc01969553b1c34db14628625623bd3e",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "eb73845f35e70bcd4062de3f2f212c3faf1bb006e84049523385f91f50b79a69",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 45,
+   "eligible": true
+  },
+  {
+   "doc": "0c2a3716cea00e86ff20557dbabb8774a4fbc1f0086873a746f2291cf1f56a84",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 28,
+   "eligible": true
+  },
+  {
+   "doc": "e50075e95a80ce3c5bfb11e55cf0c34930c5d14ff3a9eaba8c82c54b65b41a1c",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "ea7124433221c3d2505d3fac245ec446b9f084c0fb4d655f892e643a8cfb3fb7",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 3,
+   "eligible": true
+  },
+  {
+   "doc": "326a6b0721999967468fdfb93b453a8dbbb8688c8c7d659acccf554898c23acb",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 29,
+   "eligible": true
+  },
+  {
+   "doc": "5738151443e6fdb77cc3c57c36964de20455140f0141728ac909102d02972eb9",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "09cf0620947a77cfbbc8cc61c019b55e259c1643498f35dd906f9f6c95979c7a",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "b18a06a97ff5882a7a8144eb938db3f8f3d4cf6b8ff26b293c510aea9842c6d1",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "5611c3ac4dcf899e12874abd303bbb0379b6383f79d41be23a7c57c568eb9dec",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "93a967406cf6b50c8a6ac43f00ddf7a67c7bd4ddb3c76542cf5e64d6bb72cc4e",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 22,
+   "eligible": true
+  },
+  {
+   "doc": "9b41950d63a7cd8e7af528f8c85657b3dafa95b8a089105753b2387b5e362cd5",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "e4101c795ad045f4a94476c754a583aff1449556812bdfa48271e5ca4833ef96",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "f241c1dd178b63c5b149ff6af9917b6b1d5b1564a568f76ef3033e87afa33494",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "0544735aad2d7119b23fa3ad80afc1ebfbb8a3e61d9d522731efc9337018f9ab",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "360965477e3acb6b00cc43b190e9e3da8586e6d4e7b1da9c8d82f9702b3dd483",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "f3a048e07f6fad8ae2a904e48892cccb1a5006ae17d65e9590967e9080000cec",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "c1cb420247d5e3d570d19d2aa63158ef206761dbd0d4286e92a6c2bb4e6c26fa",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "328b02cb785085729a6ab41b09fb654429583da36370bed2162cde0e5dcc9262",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "34069c6026be7f6e246d978adb178ec8a7528497717fd03beee25b66c1358ff6",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "8e19b4500dcb15ee1b23a6fedd43ff36aaed683cece9af9512c5da7365cf0442",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "6ac4d3893b1d8b767aaffa136c35a39955d3c4d097a44294f4cda1e7d38caf9e",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "f2a74bdb7e0f8d99e554b65b802b8cda27835810de8af1f89e76578c22367334",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 24,
+   "eligible": true
+  },
+  {
+   "doc": "d8d5cad19ae43f020971c866fd19768d6248d70aedeb75a6ae7386966f10e53d",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 38,
+   "eligible": true
+  },
+  {
+   "doc": "75edb193332a3af99c8108e21f2b703a0d8438a0d856faa8552baf52b1a3cd74",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 42,
+   "eligible": true
+  },
+  {
+   "doc": "48e92c9c82a1c39e48e2b618b89c9ed2e4877706a33845bd95d6884ac834aafe",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "a5f431ea5442822c2a27b590355f54d86388772319ea8c4208dc688f24e51b47",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "ea688cb69b09d8fd1e97fb1ce51ecd57de73fed50506f138539e073f73f6b129",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 29,
+   "eligible": true
+  },
+  {
+   "doc": "8d8cec0362e53956e784f0e3a2aedb8060d971e2a6b48cdf34e312a706d2c40f",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 20,
+   "eligible": true
+  },
+  {
+   "doc": "79bf90c5f2007759df147427b03cc776833feb230b2ff4aeb2beaec93fd634b4",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 31,
+   "eligible": true
+  },
+  {
+   "doc": "5d38163b63750356e45cc2e1d8874a85fde354bc81ae5119f78de7de84df2ca4",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "ea688cb69b09d8fd1e97fb1ce51ecd57de73fed50506f138539e073f73f6b129",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 29,
+   "eligible": true
+  },
+  {
+   "doc": "6afdcfc4c0bad3300f1aa35c464e4fbe0b90392c8eb12ea97044ef81353016f8",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 3,
+   "eligible": true
+  },
+  {
+   "doc": "2f82630cfe0e7a8dab10e937aab1db2e5c06ecc1245ad185acfe88a5007d1942",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "95f6d9bdf7b4b3da2ec684ef814b704aa75f0902fddd0464c06772418d91a77b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "3d22eb0da57ead400575e220e1cd1a301ba9ebe3fb31a74f016d9dabe078f085",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 28,
+   "eligible": true
+  },
+  {
+   "doc": "2add39a274c7adc22fa3375416fa5f517593e7055155ff1766882af9ad9a5463",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "eb1b58397b646afd79acdcfee0c8707ae90d04885bf4f747067ba773049ee717",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 7,
+   "eligible": true
+  },
+  {
+   "doc": "294751b66dc3269348427ad131dd38cb990bddaa576fd848c87766bff8536973",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "e8fa74206ca8dbf35ad7913f732e056f0f7ad9dd106c449acd3d31b190fcd4ae",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "a56b50bcd03a56c9bdf16f3a41a322c33651d07b5b8e1901a90ad780cbe8463b",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 22,
+   "eligible": true
+  },
+  {
+   "doc": "ef79b54db5acd94282c7b4fdfd8fc44a092d441884005dc50e9b28cc0adffc6b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "387d4a4c628324260fe0e10f18d80aa90bdcbcd505127c9a12a457220db7b7f8",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "7cb9c901be86370f3b4fd034706d156b42937b9f5ad778c4d57b1164f097e21d",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "fe8e4b42d95d7fc7ecb625114b166b1c71b364ea343182fe067dd83ca5639e65",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "7a7bad8281feac87447558d8c5b3435b6fe54498803ddf9789d4f459f2bdd103",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "7119a9d8e2ce67be121496491911237fbec49363b933da5e658369c0a3a129df",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "2dae13b35f146e69d7275103bff74f0c3d77b522af04946de4218fec9185f643",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 5,
+   "eligible": true
+  },
+  {
+   "doc": "e8f531168be6276796bd7cc53acb46be97c114248feb6a75cb8818037d61513c",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "83f552eb4f7a670e8e3a62a84cf7d48ba03426879b543838ad29d8d3adb6f856",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 24,
+   "eligible": true
+  },
+  {
+   "doc": "a1b22834658f4d1f318015fc4e3b15bf48799810bcd174d4e72cea5194552934",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "8d8cec0362e53956e784f0e3a2aedb8060d971e2a6b48cdf34e312a706d2c40f",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 20,
+   "eligible": true
+  },
+  {
+   "doc": "769066d7b52535bf847b13a51713f86c8904b4531458c256f7a4b86c21343749",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "1820a5a76de9461829abc4e6552eef05ea3879b2bc1545382385353a422e0f07",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "4eee256b8ac323bda1b76d3c3eaece45251aa6088d356daa1fee87f19c29836b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 2,
+   "eligible": true
+  },
+  {
+   "doc": "32d0ea6de6cfb351d115e1d8ca380eeecddb302c4b6949585e46d4271575aee6",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "54135f53a7ba0581a5f56164cdeb7cb2ae8cdf2c7e9abc2ced37c47c9eff5523",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "e97e4494c1a11172a74e089349a65dbc0fb0e6eb82bd5afd6daa314986f3318b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 27,
+   "eligible": true
+  },
+  {
+   "doc": "be8434546a4ee6b6f028ce5cf2724e2fa87febf26594d00b22a87c43b1e512b2",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "4b8843c69e4fba9c89077bd6bfc206e5072267ca2b3760ae32b5b0c7381e1d17",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "42ddff6d9b02c47629782758dad97da0de7212fffd6bb6e21bb17732fd49a282",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "1fcff46cf22661b44a8e7a02f45f43e16d2e8653d5828b4e29df28a554106398",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "d56b08bfc29184b407f1270ec8ec9efa7dde5a97d93621a4a3cbcfe52a6e132a",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 44,
+   "eligible": true
+  },
+  {
+   "doc": "b18a06a97ff5882a7a8144eb938db3f8f3d4cf6b8ff26b293c510aea9842c6d1",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "4121140bc30578b0aa12330ed655c16bcdb9fee3c3845057b3a4769a3ff1d676",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "15abe2ca13968f212fb3c7c7337f09bdb24b6734be8a858b9412ee12c7fa85dd",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "9aa0c5ee7642b6e2520d18d94a02400847efc611105f14a6b57fee4ae1818c92",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 3,
+   "eligible": true
+  },
+  {
+   "doc": "432a04c3e9db9e99b4fec950e1d4acb534c4a8fdfe2d07f13a2fa6306d42ab2a",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "af84adecb6626aa6dafa12993dda6820770daa75a8961137decbf608700cedaa",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "5611c3ac4dcf899e12874abd303bbb0379b6383f79d41be23a7c57c568eb9dec",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "c06d0636e17f6ba18f0c1ebe3225c23aee03e0d6707de0571a7a62fa0fbb83cd",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "ca08acad10564ca901a3d4e664beef6e715f12eaf44870b67658014c7c8cc576",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 23,
+   "eligible": true
+  },
+  {
+   "doc": "a36d799af13f25a853eca679ce5a80a41f96ddbefa3f0c9ccef62da7063f2a70",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "f7565ebe04a002f58184c462edb3116bd8ebb5baef6d0537c516f6b96cab13f2",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 27,
+   "eligible": true
+  },
+  {
+   "doc": "326a6b0721999967468fdfb93b453a8dbbb8688c8c7d659acccf554898c23acb",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 29,
+   "eligible": true
+  },
+  {
+   "doc": "d559ecf6c99d81080a8852586dc0c41737ad986696146ce429e445fd25298173",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "d2bebefdde792e3dba94b98aaff4012236500c61d9b32c4c97d9be2be7829739",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "3c3fbf65ac353fcaf3ef7d371d1ef456214e0cdec3f855721801c19f786925ee",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "be8434546a4ee6b6f028ce5cf2724e2fa87febf26594d00b22a87c43b1e512b2",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "cf7e926e248aea767ce60eceed12f0f1fc6638b9040b6d5015839e35718bd650",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 4,
+   "eligible": true
+  },
+  {
+   "doc": "cf0622ab378a8a5b2caeb087524fc52fecc55f7229f400712390681a653eb537",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "769066d7b52535bf847b13a51713f86c8904b4531458c256f7a4b86c21343749",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "39439e865b50334e342190046527e0598da0d35ef3d7552521b0ef2ffded0bdf",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "595fe36e0fe3e4297ee7534a333d38655430e2c1a29b03d1bb0bf3b6f5f26aa2",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "61ec1fe26cc2a12372e88544ae8dada37bbb327a7d569294f433cf9a9ce73426",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "58175fc8dd96d34adc0245167ff57759ea405d184afb8cdb484663f0d935b291",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "bc0530630a7bf0f739ade6f1f3bb2888ec739e66ddee6842041567be020b8602",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "74964dc9d44c666ef33849cd9748e3dd4d663651f37e6af7c8d9079f7865298c",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "9b30c8896b574daf14cd11afe867cecc7b67c7deab61f1c81f1c8cb0c8ec9995",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "2949612aea22925b1ab64f4167856c25a9dba287c75ab5067e91e6a8d2bb61ad",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "53bde4541970662aa1656e84a165bc0d7e80b99b2781443c5ba65c2418bd8d23",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 5,
+   "eligible": true
+  },
+  {
+   "doc": "4b8843c69e4fba9c89077bd6bfc206e5072267ca2b3760ae32b5b0c7381e1d17",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "767d41825c21766179b1d5d1621ba158f5dc04b6f867d3ecc5807080262f9e87",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "e1943e915fa97bf8b11ea2887465e8c76e24c669abe89fef94f4a45b329e5d05",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "7d1aacf11671b0cfbebbfe90f1dd80b66daea13f0abef14ee18d3f21c0d82e05",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 27,
+   "eligible": true
+  },
+  {
+   "doc": "2ec8bd6b2777c0bb2afc89e97f82fe4ecd29c3711d42303521ba21fad573c592",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "4ac77f5c7af12ca5f84a0a73732254129719b633823463ca776768c83ff73620",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "bc0530630a7bf0f739ade6f1f3bb2888ec739e66ddee6842041567be020b8602",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "2add39a274c7adc22fa3375416fa5f517593e7055155ff1766882af9ad9a5463",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "6f29e077ef318bd4b4262cc6907a3f7427b2b5773991971dfe23e697f0e012d3",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "7a5117fdaa22fc481469e7f0c0b62c3227de5055479098f9a1ce9b8cb7d14b28",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 8,
+   "eligible": true
+  },
+  {
+   "doc": "5a1bbbbd2eb3028dc08eed563e24a58d5cb00cff73c0dea66c2136f153ea747e",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "a61027382c474043b09c6e00f03c9af09114b098ef09340a11ed73a1a39e7221",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "295a4c5ef86e91f46edf61413bea61fac7e7048bf3211e3132a53efdf52fb41a",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 42,
+   "eligible": true
+  },
+  {
+   "doc": "beba5946abaf19ea76ccc8c1b2522dba20bb12305649d2a891c2a597d58bb881",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 36,
+   "eligible": true
+  },
+  {
+   "doc": "871c69621ca157e56edefd28854e0a3183adafb82b2701a91bb8b8e20ad4f1a6",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "34069c6026be7f6e246d978adb178ec8a7528497717fd03beee25b66c1358ff6",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "d660ebead6c63a886e6a801cb83478cf39bc284b07245683cbdce366cce89323",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 36,
+   "eligible": true
+  },
+  {
+   "doc": "b3abf499c46fa1466a087b35e8136d140ef792253c57c1e6b250cd5e00b3bd14",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 29,
+   "eligible": true
+  },
+  {
+   "doc": "860c4043383bd2cc53e9f306da4f86f72585e36b7ab9fc7ff8484552b11e5e91",
+   "scores": {
+    "vector": 0,
+    "adjacent": 1,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "7cb9c901be86370f3b4fd034706d156b42937b9f5ad778c4d57b1164f097e21d",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "dd70f4e7c34bfa929b66fe9d340b9d60542ff9bba3010f2deccea4bef4fe0ec6",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 20,
+   "eligible": true
+  },
+  {
+   "doc": "294751b66dc3269348427ad131dd38cb990bddaa576fd848c87766bff8536973",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 16,
+   "eligible": true
+  },
+  {
+   "doc": "6afdcfc4c0bad3300f1aa35c464e4fbe0b90392c8eb12ea97044ef81353016f8",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 3,
+   "eligible": true
+  },
+  {
+   "doc": "2ec8bd6b2777c0bb2afc89e97f82fe4ecd29c3711d42303521ba21fad573c592",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 25,
+   "eligible": true
+  },
+  {
+   "doc": "424857e1d8acbd6ff5611dae8340878ec63cab8942a8cbf0df291fe49ed4f0c1",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 23,
+   "eligible": true
+  },
+  {
+   "doc": "a7028031d3798082e0b0c70e3573228d3ac80cb7a169a33ad92fd652cba76b84",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 7,
+   "eligible": true
+  },
+  {
+   "doc": "5e71a76014a3b2cf71d7f47fa1f8b109ddc53b75706c296759b191edf863cb77",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "f47915c01b77e24407b15df7e9ee6b9af844c2d3aa1555bf67decdc532c72a7b",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 18,
+   "eligible": true
+  },
+  {
+   "doc": "ad3766fbfb4fbe024cf5124b08027c39975efc7d95d17e2798f87c2a86a3869e",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "e5ab7083b0ccb4b597b1f48cc9f0b65e4ad8d666c51c261ab7a49d1256bd779f",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 19,
+   "eligible": true
+  },
+  {
+   "doc": "8aa0247c05b39bab5e0d69527d18c5d3b33959266e85113d4845b428d90b26ed",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 6,
+   "eligible": true
+  },
+  {
+   "doc": "9a673f4c4b82e7db2bb97549411dfe2c24a0b665809cd92369ff24a9dcf16f69",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "9f41589e273f52ef0194de15a3bd98ae1dc8d9c4c4a0fbd8654d9954d8f0bbdc",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 21,
+   "eligible": true
+  },
+  {
+   "doc": "4c668ff14a8b97772b32036e2ae21131ca6d88dd4fbf580615feb17a74c8c117",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 9,
+   "eligible": true
+  },
+  {
+   "doc": "be8434546a4ee6b6f028ce5cf2724e2fa87febf26594d00b22a87c43b1e512b2",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "eb1b58397b646afd79acdcfee0c8707ae90d04885bf4f747067ba773049ee717",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 7,
+   "eligible": true
+  },
+  {
+   "doc": "c30355b7a329f8378d62a28bfa63be005574257791a5451a4040ceec08c55db8",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 11,
+   "eligible": true
+  },
+  {
+   "doc": "5d38163b63750356e45cc2e1d8874a85fde354bc81ae5119f78de7de84df2ca4",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 10,
+   "eligible": true
+  },
+  {
+   "doc": "cc971e3cbc0c3e34f13ef23f3adddc029e423249e8cc47c380d3861ec0fec032",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "92888cbb6cfc14e5bb46e5cda17c5fb77e9c4e5b20e3ef02180becc5e0405540",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 17,
+   "eligible": true
+  },
+  {
+   "doc": "ff103ac3d0e6583fb88a14a17c45aa22ea9f767b8cde64be72ae49f312ad3bfa",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 13,
+   "eligible": true
+  },
+  {
+   "doc": "297389486309e7432bd764035ad98b55decb5e112a0b33fd19a4b886d0ac10cc",
+   "scores": {
+    "vector": 1,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "fe8e4b42d95d7fc7ecb625114b166b1c71b364ea343182fe067dd83ca5639e65",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 1,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 15,
+   "eligible": true
+  },
+  {
+   "doc": "c2af1e5ea5561a81c7021dadb699a0d9c1ce17eea095949678701b18c26837c4",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 7,
+   "eligible": true
+  },
+  {
+   "doc": "a654a195ee55dc565c84ef80180841ded57717ab9f0582ad41b475893da108fa",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 0
+   },
+   "edges": 14,
+   "eligible": true
+  },
+  {
+   "doc": "30c91d966be31105a34980e6093e4709088d9f97fe43f3bcd01a770647b03172",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 1
+   },
+   "edges": 12,
+   "eligible": true
+  },
+  {
+   "doc": "d56b08bfc29184b407f1270ec8ec9efa7dde5a97d93621a4a3cbcfe52a6e132a",
+   "scores": {
+    "vector": 0,
+    "adjacent": 0,
+    "nearest": 0,
+    "flat": 0,
+    "graph": 0,
+    "shuffle": 0,
+    "table": 0
+   },
+   "edges": 44,
+   "eligible": true
+  },
+  {
+   "doc": "663d0b5799fad829e0e8f41508b14f0852520f018636abfdd5c0d34b0bb2b22e",
+   "scores": {
+    "vector": 1,
+    "adjacent": 1,
+    "nearest": 1,
+    "flat": 1,
+    "graph": 1,
+    "shuffle": 1,
+    "table": 1
+   },
+   "edges": 23,
+   "eligible": true
+  }
+ ]
+}
