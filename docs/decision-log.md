@@ -19,3 +19,5 @@ December 12, 2026, 12:36 AM PST. Build a demo and drafts in a private repository
 12:59 AM PST. Gate 2. Retain five different decisions for review. The two new archive options have accessible official human tests, but differ in corpus construction. FinQA and QASPER have confounding arithmetic and free-form scoring. Require a falsifiable control for all five.
 
 1:00 AM PST. Gate 3. Independent attacker D/B/C/E/A and defender B/D/E/A/C maintained their rankings after exchange. Both require testing dates and period-aware shortcuts. Wrote both screening contracts before implementation. No test tuning or paid inference at this gate.
+
+1:05 AM PST. Date desk failed. On the corrected run nearest year found seven more target strings than graph retrieval. No paid answer run. Reviewer also caught a finance header scoring error. All methods now receive credit for a header when any row containing it is retrieved. Added regression tests and started fresh traversal. The new commercial case for C justifies a conditional fallback, with a frozen disjoint development and distractor protocol.

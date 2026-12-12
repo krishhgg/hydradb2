@@ -65,3 +65,21 @@ def test_summary_contract():
 
     with pytest.raises(ValueError):
         summarize([{"answers": {}}])
+
+
+def test_screens_never_create_answers_at_passage_boundaries():
+    from poc.screen import score
+
+    rows = [("Intro", "New"), ("City", "York was founded")]
+    assert not score("time", {"targets": ["New York"]}, rows, [0, 1])
+    assert score("time", {"targets": ["York"]}, rows, [0, 1])
+    assert not score("time", {"targets": [""]}, rows, [0, 1])
+
+
+def test_every_filing_row_carries_its_header():
+    from poc.screen import score
+
+    data = {"qa": {"gold_inds": {"table_0": "header"}}}
+    rows = [("table_1", "2021  $50"), ("text_0", "commentary")]
+    assert score("fin", data, rows, [0])
+    assert not score("fin", data, rows, [1])

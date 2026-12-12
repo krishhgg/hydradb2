@@ -195,11 +195,17 @@ def retrieve(kind, rows, q, v, pairs):
 
 def score(kind, d, rows, ids):
     if kind == "time":
-        text = " " + " ".join(normalize(rows[i][1]) for i in ids) + " "
+        texts = [" " + normalize(rows[i][1]) + " " for i in ids]
         return any(
-            " " + normalize(t) + " " in text for t in d["targets"] if normalize(t)
+            " " + normalize(t) + " " in text
+            for text in texts
+            for t in d["targets"]
+            if normalize(t)
         )
-    return set(d["qa"]["gold_inds"]) <= {rows[i][0] for i in ids}
+    found = {rows[i][0] for i in ids}
+    if any(k.startswith("table_") for k in found):
+        found.add("table_0")
+    return set(d["qa"]["gold_inds"]) <= found
 
 
 async def run(kind):
