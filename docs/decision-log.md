@@ -9,3 +9,11 @@ December 12, 2026, 12:36 AM PST. Build a demo and drafts in a private repository
 12:47 AM. All 2,091 official pairs completed. We then added an exploratory ablation for the 253 prompts changed by parent traversal. Equivalent prompts use the original graph receipt. Traversal lost six correct labels overall, so we cannot attribute the accuracy gain to that step. We kept it because correct answers with every gold citation rose by 43. This follow-up metric permits extra citations. See results/summary.json.
 
 12:48 AM. Replay reproduced the summary byte for byte. The local review desk passed the desktop and phone interaction checks. External publication remains pending.
+
+## December 12, full restart
+
+12:55 AM PST. Preserve the first version in docs/first-pass and on review-desk. Keep GPT-6.3 Astra medium as lead and low for independent workers, research, reader and review. The entrant confirmed pre-event work is allowed and requested Astra-only review as an explicit Greptile exception. Maintain the $25 cumulative budget, private visibility and CI plus review merge gate. Full process overrides compression. The original spend estimate is $8.72.
+
+12:58 AM PST. Gate 1. The announcement and Luma agree on sponsor and benchmark. The published tests differ in whether they supply the answer documents. Compare both the professional workflow and the fairness of a retrieval experiment before choosing. See brief.md for unknowns.
+
+12:59 AM PST. Gate 2. Retain five different decisions for review. The two new archive options have accessible official human tests, but differ in corpus construction. FinQA and QASPER have confounding arithmetic and free-form scoring. Require a falsifiable control for all five.
