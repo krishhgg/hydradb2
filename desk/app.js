@@ -36,7 +36,9 @@ function load() {
   $("verdict").value = value?.decision || "Pending review";
   $("notes").value = value?.notes || "";
   $("saved").textContent = value
-    ? "Saved on this device"
+    ? value.draft
+      ? "Unsaved draft in this tab"
+      : "Saved on this device"
     : "Check both sources before approving.";
 }
 function save() {
@@ -95,8 +97,31 @@ function render() {
       (item.answers[arm].exact ? "  ✓" : "  ·  Check manually")
     : "No answer key supplied";
   $("switch").replaceChildren();
+  $("switch").classList.toggle("compare", !!DB.summary);
   for (const [k, label] of Object.entries(names)) {
     const btn = el($("switch"), "button", label, k === arm ? "on" : "");
+    if (DB.summary) {
+      const x = item.answers[k];
+      btn.textContent = "";
+      el(btn, "span", label, "armName");
+      el(
+        btn,
+        "b",
+        x.pred === "UNKNOWN" ? "No answer" : x.pred,
+        x.exact ? "match" : "check",
+      );
+      const line = el(
+        btn,
+        "span",
+        item.ranking[k].map((j) => DB.docs[j].title).join(" · "),
+        "pairNames",
+      );
+      line.title = line.textContent;
+      btn.setAttribute(
+        "aria-label",
+        label + " " + x.pred + " " + line.textContent,
+      );
+    }
     btn.setAttribute("aria-pressed", k === arm);
     btn.onclick = () => {
       arm = k;
@@ -208,6 +233,15 @@ $("miss").onclick = () => {
     }
   }
 };
+for (const id of ["verdict", "notes"])
+  $(id).oninput = () => {
+    memory[recordKey()] = {
+      decision: $("verdict").value,
+      notes: $("notes").value,
+      draft: true,
+    };
+    $("saved").textContent = "Unsaved draft in this tab";
+  };
 $("save").onclick = save;
 $("export").onclick = () => {
   const x = current(),

@@ -497,6 +497,80 @@
           font-size: 11px;
         }
       }
+
+      .tabs:has(.compare) {
+        display: block;
+      }
+      .switch.compare {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        padding: 0;
+        background: none;
+      }
+      .compare button {
+        min-width: 0;
+        text-align: left;
+        background: white;
+        border: 1px solid var(--line);
+        padding: 12px 15px;
+      }
+      .compare button.on {
+        border: 2px solid var(--green);
+        padding: 11px 14px;
+        background: #f4fffb;
+      }
+      .compare button:hover {
+        border-color: var(--green);
+      }
+      .armName {
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .compare b {
+        display: block;
+        overflow-wrap: anywhere;
+        font-size: 17px;
+        line-height: 1.35;
+        margin: 3px 0;
+      }
+      .match {
+        color: var(--green);
+      }
+      .match:after {
+        content: " ✓";
+      }
+      .check {
+        color: #92490b;
+      }
+      .pairNames {
+        display: block;
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      .tabs:has(.compare) small {
+        display: block;
+        margin-top: 9px;
+      }
+      @media (max-width: 730px) {
+        .switch.compare {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .compare button {
+          padding: 9px;
+        }
+        .compare button.on {
+          padding: 8px;
+        }
+        .compare b {
+          font-size: 15px;
+        }
+        .pairNames {
+          font-size: 12px;
+        }
+      }
     </style>
   </head>
   <body>
