@@ -26,3 +26,8 @@ replay: test
 
 demo:
 	$(PY) build.py
+
+.PHONY: screens
+screens:
+	$(PY) -m poc.screen time
+	$(PY) -m poc.screen fin
