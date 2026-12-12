@@ -17,3 +17,5 @@ December 12, 2026, 12:36 AM PST. Build a demo and drafts in a private repository
 12:58 AM PST. Gate 1. The announcement and Luma agree on sponsor and benchmark. The published tests differ in whether they supply the answer documents. Compare both the professional workflow and the fairness of a retrieval experiment before choosing. See brief.md for unknowns.
 
 12:59 AM PST. Gate 2. Retain five different decisions for review. The two new archive options have accessible official human tests, but differ in corpus construction. FinQA and QASPER have confounding arithmetic and free-form scoring. Require a falsifiable control for all five.
+
+1:00 AM PST. Gate 3. Independent attacker D/B/C/E/A and defender B/D/E/A/C maintained their rankings after exchange. Both require testing dates and period-aware shortcuts. Wrote both screening contracts before implementation. No test tuning or paid inference at this gate.

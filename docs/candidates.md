@@ -27,3 +27,9 @@ An evidence synthesis team checks which experiment supports a paper's conclusion
 ## Shared engineering hurdle
 
 All candidates can use December's [SelfGraph entity retrieval](https://github.com/hydra-db/selfgraph/releases/tag/v0.3.0) over HydraDB 0.5.0 to fetch typed neighbors locally. A database brand is not an ablation. Charge each method for the sources its reader sees, remove links, and give the simplest relevant alternative the same text. Never use test metadata to construct an edge. Independent rankings follow before experiments.
+
+## Independent reviews and exchange, 1:00 AM PST
+
+The skeptical worker ranked D, B, C, E, A. The defender ranked B, D, E, A, C. They read each other's objections after submitting. The worker kept D first for its buyer but conceded a full table could end the case. The defender retained B because its questions require dates, while 272 of 883 FinQA development questions need only a single row and 198 need prose alone. Both required a strong flat control. The worker proposed five points over vectors and three over the best control on 100 examples. The defender preferred three and two on at least 200. We chose 200 and the stricter margin on the evidence screening task to avoid a paid run on a weak retrieval result.
+
+Park A as the intact reference. E needs reliable table extraction and a new evaluation of non-extractive answers. C has a custom retrieval setting and weak editorial fit for puzzle questions. Reopen C only if both stronger workflow candidates fail, and then test an independent corpus with distractors. The commercial challenge still requires two recurring user examples and a buyer prepared to discuss a paid pilot. No customer outreach authorized.
