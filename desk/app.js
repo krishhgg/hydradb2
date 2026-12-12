@@ -74,6 +74,15 @@ function markText(node, text, span, answer) {
   el(node, "mark", text.slice(start, end), cls);
   node.append(text.slice(end));
 }
+function phrase(page, span) {
+  if (!span) return "";
+  const prefix = Array.from(page.body).slice(0, span[0]).join("");
+  return (
+    prefix.match(
+      /\b(directed by|written by|founded by|son of|daughter of|married to|composed by|produced by|played by|published by|born in|located in|created by|edited by|starring|also known as)\s+$/i,
+    )?.[0] || ""
+  );
+}
 function render() {
   const item = current(),
     pred = item.answers[arm].pred,
@@ -140,13 +149,16 @@ function render() {
   }[arm];
   const path = $("path");
   path.replaceChildren();
+  $("pinned").textContent =
+    names[arm] + " · " + $("prediction").textContent + "  ↑";
+  const relation = linked ? phrase(f ? left : right, linked) : "";
   el(path, "strong", left.title);
   el(
     path,
     "i",
     linked
       ? f
-        ? "mentions"
+        ? relation.trim() || "mentions"
         : "mentioned by"
       : arm === "graph"
         ? "no direct link"
@@ -167,7 +179,8 @@ function render() {
       l.rel = "noopener noreferrer";
     } else el(bar, "small", "Archive record " + (j + 1));
     el(article, "h3", page.title);
-    const span = linked ? (k ? (f ? null : r) : f) : null;
+    const hit = linked ? (k ? (f ? null : r) : f) : null;
+    const span = hit ? [hit[0] - Array.from(relation).length, hit[1]] : null;
     const p = el(article, "p");
     markText(p, page.shown, span, pred);
     if (page.body !== page.shown) {
@@ -185,6 +198,7 @@ function render() {
   });
   load();
 }
+$("pinned").onclick = () => $("switch").scrollIntoView({ block: "center" });
 function filter() {
   const term = $("search").value.toLowerCase().trim();
   visible = DB.items

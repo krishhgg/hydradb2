@@ -6,3 +6,4 @@ Before the first render, freeze four equally weighted criteria scored 1 to 5. Ca
 |---|---|---|---:|---|
 | 1 | 5, 5, 3, 4 | 5, 5, 3, 4 | 4.25 | Both readers had to remember the other methods' answers and titles. |
 | 2 | 5, 4, 4, 4 | 5, 5, 4, 4 | 4.375 | Keep the comparison rows. One reader wanted context for the mention. The other lost the selected answer while scrolling on mobile. |
+| 3 | 5, 5, 4, 4 | 5, 5, 4, 4 | 4.50 | Keep literal phrase context and a pinned jump back to the mobile comparison. Long passages still separate the editor from the controls. |

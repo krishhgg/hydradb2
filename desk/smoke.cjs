@@ -17,7 +17,7 @@ const fs = require("node:fs"),
       assert.equal(await p.innerText("#prediction"), "Laretei");
       assert.equal(
         await p.locator("#sources mark").first().innerText(),
-        "Daniel Bergman",
+        "directed by Daniel Bergman",
       );
       assert(await p.evaluate(() => document.body.scrollWidth <= innerWidth));
       await p.screenshot({
