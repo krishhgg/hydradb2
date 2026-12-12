@@ -5,3 +5,7 @@ December 12, 2026, 12:36 AM PST. Build a demo and drafts in a private repository
 12:37 AM. Both reviews confirmed access to the official NDA split. Use deterministic SelfGraph extraction to preserve the inference budget. Test retrieval on development documents before spending on test answers. SelfGraph's December local HydraDB support allows a single-command startup. Pin the SDK revision because the released Python package lacks this startup path.
 
 12:41 AM. Local Docker ran HydraDB 0.5.0. The hosted runner refused to start due to account billing. Keep PRs open and run the same tests locally. All arms return three spans. Run both readers independently and charge failures against the local budget. No test selection by outcome.
+
+12:47 AM. All 2,091 official pairs completed. We then added an exploratory ablation for the 253 prompts changed by parent traversal. Equivalent prompts use the original graph receipt. Traversal lost six correct labels overall, so we cannot attribute the accuracy gain to that step. We kept it because correct answers with every gold citation rose by 43. This follow-up metric permits extra citations. See results/summary.json.
+
+12:48 AM. Replay reproduced the summary byte for byte. The local review desk passed the desktop and phone interaction checks. External publication remains pending.

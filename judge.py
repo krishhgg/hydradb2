@@ -4,7 +4,6 @@ import asyncio
 import hashlib
 import json
 import time
-from pathlib import Path
 import fcntl
 from dotenv import load_dotenv
 import tiktoken
@@ -47,7 +46,7 @@ def record(row):
         print(json.dumps(row), file=f)
 
 
-def jobs(split, count):
+def jobs(split, count, ablate=True):
     db = dataset(split)
     for doc in db["documents"][:count]:
         path = DATA / split / f"{doc['id']}.json"
@@ -55,13 +54,22 @@ def jobs(split, count):
             raise RuntimeError(f"Missing retrieval for {doc['id']}")
         ranks = json.loads(path.read_text())["rows"]
         for key, label in db["labels"].items():
-            for arm in ("vector", "graph"):
+            for arm in ("vector", "graph", "direct") if ablate else ("vector", "graph"):
+                cache_arm = (
+                    "graph"
+                    if arm == "direct" and ranks[key]["direct"] == ranks[key]["graph"]
+                    else arm
+                )
                 text = prompt(label["hypothesis"], passages(doc), ranks[key][arm])
-                ident = hashlib.sha256((MODEL + arm + text).encode()).hexdigest()
+                ident = hashlib.sha256((MODEL + cache_arm + text).encode()).hexdigest()
                 yield ident, text, doc, key, arm
 
 
-async def run(split, count, n):
+async def run(split, count, n, ablate=False):
+    await infer(((i, t) for i, t, *_ in jobs(split, count, ablate)), n)
+
+
+async def infer(requests, n):
     load_dotenv(".env.local")
     with (DATA / "eval.lock").open("w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -107,7 +115,7 @@ async def run(split, count, n):
                 if len(done) % 50 == 0:
                     print(len(done), round(spent, 4), flush=True)
 
-        pending = {i: t for i, t, *_ in jobs(split, count) if i not in done}
+        pending = {i: t for i, t in requests if i not in done}
         results = await asyncio.gather(
             *(ask(i, t) for i, t in list(pending.items())[:n]), return_exceptions=True
         )
@@ -129,4 +137,6 @@ async def run(split, count, n):
 if __name__ == "__main__":
     import sys
 
-    asyncio.run(run(sys.argv[1], int(sys.argv[2]), int(sys.argv[3])))
+    asyncio.run(
+        run(sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), "--ablate" in sys.argv)
+    )
