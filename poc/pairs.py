@@ -98,7 +98,8 @@ def score(rows, docs, ranks):
     best = max(["vector", "title", "second"], key=rates.get)
     return dict(
         n=len(rows),
-        titles=len(docs),
+        records=len(docs),
+        titles=len({t for t, s in docs}),
         pairs=len(groups),
         recall=rates,
         pair_average=weighted,
