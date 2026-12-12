@@ -1,0 +1,9 @@
+# Who would try this?
+
+First user is a second editor on a recurring paid quiz pack. The buyer is the managing editor who owns corrections and review throughput. Current work is to open the writer's references, reconstruct the chain, calculate the answer and check for plausible alternatives. A disputed question can invalidate a round. [Jeopardy describes reconsidering a contestant's answer](https://origin2.jeopardy.com/jbuzz/streaker-updates/rare-scenario-when-contestant-returns). That incident illustrates a risk outside this benchmark. Sourcepair does not eliminate ambiguity.
+
+[Water Cooler Trivia](https://www.watercoolertrivia.com/jobs) and [Trivia Warehouse](https://triviawarehouse.com/pages/how-we-write-trivia) document recurring editorial work. [Factiverse](https://www.factiverse.ai/solutions/text) and a manual source list are substitutes. The strongest objection is that a careful writer already submits two references. A publisher with a small, stable question bank may gain little. A weekly pack's retail price is a poor proxy for software budget.
+
+Propose a blind crossover trial with two editors, 40 unseen draft clues and their own permitted sources. Rotate editor and tool by clue. Log time to decision, missed alternates, unsupported approvals and rewrites against independent adjudication. Require at least 30% lower median review time with no additional false approvals. Ask the budget owner to price a four-week pilot only after seeing results. No outreach, customer commitment or savings measured. Until then, the commercial case is a hypothesis.
+
+Importing source records is friction. Longer term, maintaining an editor-reviewed title dictionary and showing what other clues a changed source touches could justify repeated use. HydraDB would store those shared dependencies. That future workflow is outside the tested result.
