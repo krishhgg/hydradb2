@@ -136,3 +136,28 @@ def test_no_answer_fields_reach_reader():
     inputs = list(calls([row], run))
     assert len(inputs) == 4 and len(set(i[2] for i in inputs)) == 1
     assert all("DO NOT SHOW" not in t and "HIDDEN" not in t for *_, t in inputs)
+
+
+def test_review_is_invalidated_by_new_evidence_or_answer():
+    from desk.build import package
+
+    def version(body="A", url="https://example.org/", pred="June"):
+        bundle = package(
+            dict(docs=[("A", body), ("B", "B")], ranks=[{"graph": [0, 1]}], edges=[]),
+            [{"question": "Month?"}],
+            [{"graph": {"pred": pred}}],
+            [url, "https://example.org/B"],
+        )
+        return bundle["items"][0]["answers"]["graph"]["revision"]
+
+    assert (
+        len(
+            {
+                version(),
+                version(body="revision"),
+                version(url="https://example.org/2"),
+                version(pred="July"),
+            }
+        )
+        == 4
+    )

@@ -21,12 +21,7 @@ let i = DB.start,
 const current = () => DB.items[i],
   ids = () => current().ranking[arm];
 function recordKey() {
-  return JSON.stringify([
-    "sourcepair-v1",
-    current().question,
-    arm,
-    ...ids().map((j) => DB.docs[j].title),
-  ]);
+  return "sourcepair-v2/" + current().answers[arm].revision;
 }
 function load() {
   let value = memory[recordKey()];
@@ -208,9 +203,9 @@ function filter() {
       return (
         !term ||
         x.question.toLowerCase().includes(term) ||
-        x.ranking.graph.some((j) =>
-          DB.docs[j].title.toLowerCase().includes(term),
-        )
+        Object.values(x.ranking)
+          .flat()
+          .some((j) => DB.docs[j].title.toLowerCase().includes(term))
       );
     });
   $("picker").replaceChildren();
@@ -220,6 +215,13 @@ function filter() {
     $("picker").add(new Option("No matches. Clear search to reset.", ""));
   for (const k of ["picker", "prev", "next"])
     $(k).disabled = visible.length === 0;
+  for (const child of $("workspace").children) {
+    if (child.id !== "filters") child.hidden = !visible.length;
+  }
+  if (!visible.length) {
+    $("picker").selectedIndex = 0;
+    return;
+  }
   if (visible.length && !visible.includes(i)) i = visible[0];
   render();
 }

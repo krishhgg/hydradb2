@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import json
+import hashlib
 from pathlib import Path
 from urllib.parse import urlsplit
 from fastembed import TextEmbedding
@@ -32,6 +33,18 @@ def package(run, rows, cases, urls=None):
         dict(title=t, body=s, shown=excerpt(s), url=urls[i] if urls else "")
         for i, (t, s) in enumerate(run["docs"])
     ]
+    for row, rank, answers in zip(rows, run["ranks"], cases, strict=True):
+        for arm, answer in answers.items():
+            payload = [
+                row["question"],
+                row.get("answer"),
+                arm,
+                answer["pred"],
+                [docs[i] for i in rank[arm]],
+            ]
+            answer["revision"] = hashlib.sha256(
+                json.dumps(payload, sort_keys=True).encode()
+            ).hexdigest()
     return dict(
         docs=docs,
         edges=run["edges"],

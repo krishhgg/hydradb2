@@ -28,6 +28,8 @@ const fs = require("node:fs"),
       assert.equal(await p.innerText("#prediction"), "Not established");
       await p.click("#miss");
       assert.match(await p.innerText("#comparison"), /Check manually/);
+      await p.fill("#search", "no-such-clue-12345");
+      assert(!(await p.isVisible("#decision")));
       await p.fill("#search", "Brenda Brave");
       assert((await p.locator("#picker option").count()) > 0);
       await p.fill("#search", "");
@@ -52,6 +54,13 @@ const fs = require("node:fs"),
         fullPage: true,
       });
       await p.goto(pathToFileURL("Sourcepair-local.html").href);
+      await p.selectOption("#verdict", { label: "Verified" });
+      await p.click("#save");
+      await p.evaluate(() => {
+        current().answers.graph.revision = "updated";
+        render();
+      });
+      assert.equal(await p.inputValue("#verdict"), "Pending review");
       console.log(
         width,
         await p.innerText("#path"),
