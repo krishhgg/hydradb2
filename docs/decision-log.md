@@ -3,3 +3,5 @@
 December 12, 2026, 12:36 AM PST. Build a demo and drafts in a private repository. Use GPT-6.3 Astra low for workers and answer generation, medium for lead review. Use only that model for reviews. Limit inference to $25. No hosting purchase, publication or submission. Merge after CI and review.
 
 12:37 AM. Both reviews confirmed access to the official NDA split. Use deterministic SelfGraph extraction to preserve the inference budget. Test retrieval on development documents before spending on test answers. SelfGraph's December local HydraDB support allows a single-command startup. Pin the SDK revision because the released Python package lacks this startup path.
+
+12:41 AM. Local Docker ran HydraDB 0.5.0. The hosted runner refused to start due to account billing. Keep PRs open and run the same tests locally. All arms return three spans. Run both readers independently and charge failures against the local budget. No test selection by outcome.
