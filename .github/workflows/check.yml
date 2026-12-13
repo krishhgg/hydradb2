@@ -10,5 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: git check-ignore .env.local data/nda.zip
+      - run: git check-ignore .env.local && git check-ignore data/nda.zip
       - run: test -s docs/brief.md && test -s docs/poc-1-nda.md
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q tests.py
