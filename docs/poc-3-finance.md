@@ -1,0 +1,5 @@
+# Filing reconciliation screening contract
+
+Frozen December 12 at 1:00 AM PST, before code. Select the first 200 [FinQA development](https://github.com/czyssrs/FinQA/blob/0f16e2867befa6840783e58be38c9efb9229d742/dataset/dev.json) items by SHA-256 of the document ID. Include prose-only cases. No tuning. Build source rows with headers and prose for every method. Keep gold indices, answers and programs out of retrieval.
+
+Hypothesis. A graph can recover sibling operands in the same reporting period. Score complete coverage of all labeled evidence IDs at three passages against header-aware BGE, adjacency and lexical period lookup. Shuffle destinations and compare against disabling links. Report unrestricted table coverage as a diagnostic, outside the three-passage contest. Use the same margins and uncertainty rule as the date pilot. Failure ends this mechanism before paid inference. Only a pass proceeds to the identical arithmetic reader on retrieved versus full context, then official execution accuracy. A row match does not prove arithmetic. Time box 30 minutes, local CPU.
