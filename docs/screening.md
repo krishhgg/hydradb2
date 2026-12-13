@@ -1,0 +1,7 @@
+# Development screens
+
+Run `make setup` once, then `make screens` with Docker running. Both screens are local and use no paid inference. The first run downloads the pinned sources and BGE model. SelfGraph starts a second local HydraDB node below data/round2. The cached vectors depend only on source rows and the pinned embedding setup. Delete the .npy files in that directory after a model change.
+
+The unit of resampling is the exact article or filing excerpt. Draw 10,000 document samples with replacement, keeping all their questions together. The interval compares the graph with the best observed simple method. Selection and small samples make these screening diagnostics. The first 200 questions in hash order can truncate the last document. Each output includes counts and one flag per method per question, without the underlying document text.
+
+Year links order paragraphs by earliest mentioned year within the same section. Filing links connect adjacent rows and consecutive occurrences of a year, so the screen cannot isolate a year link from table order. All methods get the headers in their row text. The file names, question IDs and gold annotations do not determine links. The proposed graph adds a fixed bonus for nodes next to either of the two highest-ranked flat results. A seeded control permutes destination IDs while preserving their frequencies. A positive result would still require a reader, source review and a separate test run.
