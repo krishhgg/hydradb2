@@ -213,6 +213,7 @@ async def trial(split, count):
 
 
 if __name__ == "__main__":
-    import asyncio, sys
+    import asyncio
+    import sys
 
     asyncio.run(trial(sys.argv[1], int(sys.argv[2])))

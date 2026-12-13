@@ -1,0 +1,54 @@
+{
+  "questions": 2091,
+  "documents": 123,
+  "evidenced": 1188,
+  "recall": {
+    "vector": 0.3448983886483886,
+    "nearby": 0.25609868526535196,
+    "direct": 0.605133344022233,
+    "graph": 0.6368813799369355
+  },
+  "vector": {
+    "correct": 1262,
+    "complete_citations": 198,
+    "accuracy": 0.6035389765662362,
+    "invalid": 0,
+    "cost": 0.001918389287422286,
+    "mean": 1.4372757082743908,
+    "median": 1.3052130420110188,
+    "p95": 2.418082812509965,
+    "warm_retrieval": 0.003195849206021999,
+    "estimated_total": 1.4404715574804128
+  },
+  "direct": {
+    "correct": 1551,
+    "complete_citations": 373,
+    "accuracy": 0.7417503586800573,
+    "invalid": 0,
+    "cost": 0.002131714968914395,
+    "mean": 1.4457750840621766,
+    "median": 1.318899959034752,
+    "p95": 2.3899491045158356
+  },
+  "graph": {
+    "correct": 1545,
+    "complete_citations": 416,
+    "accuracy": 0.7388809182209469,
+    "invalid": 0,
+    "cost": 0.0021190817790530847,
+    "mean": 1.4490226872958987,
+    "median": 1.3193582079838961,
+    "p95": 2.40427424950758,
+    "warm_retrieval": 0.003204819481833898,
+    "estimated_total": 1.4522275067777326
+  },
+  "interval": [
+    0.11429937828790053,
+    0.1563845050215208
+  ],
+  "wins": 358,
+  "losses": 75,
+  "changed": 253,
+  "structural_wins": 5,
+  "structural_losses": 11
+}

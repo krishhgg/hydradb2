@@ -34,3 +34,34 @@ def test_reader():
     assert "hidden" not in prompt("test", ["hidden", "visible"], [1])
     assert price(1000000, 0) == 8
     assert price(1000000, 1000000, 1000000) == 40.4
+
+
+def test_invalid_counts_as_error():
+    from report import parse
+
+    assert parse(dict(status="incomplete", answer="E 1")) == ("Invalid", [])
+    assert parse(dict(status="completed", answer="E 2 3")) == ("Entailment", [1, 2])
+    assert parse(dict(status="completed", answer="E 4")) == ("Invalid", [])
+
+
+def test_standalone_demo(tmp_path, monkeypatch):
+    import build
+    import shutil
+    from pathlib import Path
+
+    shutil.copytree("web", tmp_path / "web")
+    monkeypatch.chdir(tmp_path)
+    Path("data").mkdir()
+    Path("data/review.json").write_text('{"sample":"</script>"}')
+    build.build()
+    output = Path("Proviso.html").read_text()
+    assert 'src="review.js"' not in output and 'src="app.js"' not in output
+    assert "window.reviewData=" in output and r"\u003c/script>" in output
+
+
+def test_summary_contract():
+    from report import summarize
+    import pytest
+
+    with pytest.raises(ValueError):
+        summarize([{"answers": {}}])
