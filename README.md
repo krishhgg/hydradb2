@@ -1,51 +1,62 @@
-# Proviso
+# Sourcepair
 
-Proviso checks 17 common NDA claims and shows the clauses behind each finding. Open the review desk on NDA 6. Paragraph 18 mentions independent development. Paragraph 14 tells you why it matters. It introduces the exclusions from confidential information.
+A review desk for quiz editors. The draft asks for the surname of the mother of the director of *Brenda Brave*. The film entry names Daniel Bergman. His biography names Käbi Laretei. Sourcepair follows the mention between those two records and shows the editor the exact passages before they sign off.
 
-## Run locally
+## Try it
 
-Use Python 3.12, uv, Node 20+, Git and a running Docker engine on macOS or Linux. Run these commands from the project root.
+Start Docker and install uv, Git and Node 20 or later. Use a macOS or Linux shell in the repo root. The first run needs network access for dependencies, public datasets, the BGE model and the HydraDB image. It takes several minutes.
 
 ```sh
 make setup
 make replay
-open Proviso.html
+open Sourcepair.html
 ```
 
-On Linux use `xdg-open Proviso.html`. Replay downloads the [official ContractNLI archive](https://stanfordnlp.github.io/contract-nli/), the BGE model and HydraDB 0.5.0. It reruns SelfGraph ingestion, graph traversal and retrieval. It scores recorded responses by exact prompt hash. No OpenAI key is needed. A missing or changed prompt stops replay. The first run takes several minutes. The HTML file works offline and contains the public test agreements.
+Use `xdg-open Sourcepair.html` on Linux. Replay requires no inference key. It rebuilds the archive, extracts links, reads them from HydraDB, ranks sources and scores the recorded replies. A missing or changed prompt fails the replay. The generated file works offline.
 
-For fresh inference, configure OPENAI_API_KEY via Tokenstash or your runtime, then run `make eval`. A clean checkout makes paid requests. Existing local receipts resume interrupted runs. Use a fresh checkout for an independent measurement. The local ledger reserves estimated spend before each request and stops at $24.90. Keep a provider-side limit too. Actual model outputs, prices and network latency can change. Both commands write results/summary.json and Proviso.html. Only eval replaces recorded receipts and timings. Run `make pilot` for the first ten development NDAs and `make test` for the local checks.
+Start at clue 948, a hand-picked win. Switch to **Links off** and compare the second title. **Next graph miss** opens a question vector search got right and Sourcepair missed. Check the passages, add a note and export the decision. The desktop and phone views use the same measured cases. Recorded answers are fixed. Notes use browser storage where available. Export the review to keep a copy.
 
-## Check another agreement
-
-Give the reader a UTF-8 text file with one list item per line. The default returns three local passages and their routes. The optional flag sends those excerpts to OpenAI. Use it only on material you have permission to send. SelfGraph persists the local graph under data/node. This prototype has no tenant isolation or deletion workflow.
+## Bring your own sources
 
 ```sh
-.venv/bin/python review.py agreement.txt nda-12
-.venv/bin/python review.py agreement.txt nda-12 --send-excerpts
+.venv/bin/python -m desk.build --archive desk/example.json \
+  --question 'In what year was the final flight of the launch vehicle that carried the Webb telescope?'
+open Sourcepair-local.html
 ```
 
-The review desk uses recorded public examples. Select an agreement and issue, switch between Graph and Vector RAG, and select a citation to see it in context. Next graph miss finds a case where vector RAG alone was right. The Benchmark tab summarizes the run.
+Use a JSON array of 2 to 250 records with unique titles, text and HTTPS source URLs. The [example](desk/example.json) paraphrases public NASA and ESA materials and is separate from the evaluation. By default the tool shows evidence for manual review. Add `--send-excerpts` only when the question and both excerpts may be sent to OpenAI. This requests a new answer for the graph method only. The generated HTML includes all supplied texts. The local database persists under data/round2. Do not distribute a private archive.
 
-## Official test
+## Reproduce the evaluation
 
-[Results](results/summary.json) cover all 2,091 questions from 123 English NDAs. No test labels enter extraction, retrieval or model prompts. On the three-way inference task, Proviso answered 1,545 correctly (73.89%) and vector RAG answered 1,262 (60.35%). The difference was 13.53 percentage points with a paired agreement bootstrap interval of 11.43 to 15.64 points. The graph corrected 358 vector errors and introduced 75.
+Configure OPENAI_API_KEY in the runtime or via Tokenstash. Run `make eval` in a fresh checkout for new model calls. That command runs the tests, rebuilds the development and verified indexes, evaluates the reader, runs the window and timing checks, and generates the desk and recording cards. It replaces the local results. Existing paid receipts in data/calls.jsonl resume interrupted runs. Recorded benchmark receipts are used only by `make replay`. Exact output and live timings can vary. Use a provider limit. The local ledger reserves estimated cost before each call and stops at $24.90 across runs in one checkout.
 
-| Method | Accuracy | Evidence recall at 3 | Mean USD per question | Mean API seconds | Estimated warm seconds |
+[MoreHopQA](https://huggingface.co/datasets/alabnii/morehopqa) supplies two relevant passages for each question. **We changed retrieval.** We use every question and gold final answer from the official verified test. We sort and deduplicate the passages globally and add 559 [HotpotQA](https://huggingface.co/datasets/hotpotqa/hotpot_qa) validation excerpts with overlapping title words. All methods search 1,160 records with 1,159 titles. This is a custom pooled comparison, separate from the authors' supplied-context benchmark.
+
+| Method | Answer exact match | Both titles | Correct answer and both titles | Mean USD per clue | Mean API time |
 |---|---:|---:|---:|---:|---:|
-| BGE vector RAG | 60.35% | 34.49% | 0.001918 | 1.437 | 1.440 |
-| Issue matches only | 74.18% | 60.51% | 0.002132 | 1.446 | n/a |
-| Proviso | 73.89% | 63.69% | 0.002119 | 1.449 | 1.452 |
+| Sourcepair | 57.07% | 73.79% | 55.81% | $0.00314 | 1.45 s |
+| Second dense search | 40.97% | 49.82% | 39.09% | $0.00308 | 1.42 s |
+| BGE vector RAG | 35.06% | 41.77% | 33.63% | $0.00304 | 1.43 s |
+| Title boost, links off | 31.04% | 35.42% | 28.44% | $0.00302 | 1.42 s |
 
-Most of the gain comes from the hand-written issue vocabulary. Traversing governing clauses changed 253 prompts, fixed five answers and broke eleven. It helped reviewers gather evidence. In a follow-up analysis of 1,188 questions with labeled evidence, the number of correct answers citing every labeled span rose from 198 for vector RAG to 373 for issue matches and 416 for the full graph. Extra citations were allowed. These are descriptive results on one dataset. The experiment does not establish a speed advantage or a need for a particular database engine.
+The [1,118 paired results](results/quiz.json) show a 22.00 percentage point answer gain over vectors. A 95% interval from 10,000 bootstrap draws over 307 title pairs spans 16.06 to 27.92 points. Sourcepair fixed 299 mistakes and introduced 53. All four methods used the same GPT-6.3 Astra reader at low effort with two 160-token excerpts and a 96-token output limit. The [answer normalizer](https://github.com/Alab-NII/morehopqa/blob/main/evaluate.py) ignores case, punctuation, articles and excess spaces. We keep ambiguous and failed cases in the denominator.
 
-## How it works
+### What the graph does
 
-1. Both methods use the same official span boundaries, raw text and normalized BAAI/bge-small-en-v1.5 embeddings. The vector baseline ranks every span in the selected NDA by cosine similarity. A separate top-hit plus neighbors control scored 25.61% evidence recall.
-2. SelfGraph runs a custom text extractor. It links agreements to issues, issues to clauses, and list items to introductory clauses. Each document has its own namespace. SelfGraph reads three hops from HydraDB over Bolt. The program materializes those paths once per NDA for the 17 queries. The issue dictionary maps the published review questions to topics. It adds 0.15 for primary matches and 0.055 for secondary matches. Each of the first two matched hits can add 0.19 to its governing clause. These rules are specific to this playbook.
-3. Both readers get three verbatim spans, the same prompt and GPT-6.3 Astra at low effort with a 96-token output ceiling. Invalid outputs count as wrong. Repeated identical prompts within a method reuse their first receipt. The issue-only control reuses the graph receipt whenever the three spans and order match. For changed prompts we ran the reader again.
-4. Mean costs use [standard OpenAI prices](https://developers.openai.com/api/docs/pricing/) of $8 input, $0.40 cached input and $40 output per million tokens. Each question counts its receipt at full request cost. API timings include network time with up to 24 concurrent requests. Estimated warm times add separately measured batch query embedding and local ranking. Offline ingestion, graph materialization, passage embedding and local hardware costs are excluded. See [timing.py](timing.py) and [report.py](report.py). Accuracy uncertainty uses 10,000 document-level resamples with seed 42.
+[SelfGraph](https://github.com/hydra-db/selfgraph) runs our [custom extractor](poc/mentions.py). It matches tokenized article titles of at least four characters against body text, stores original offsets and writes directed MENTIONS edges into [HydraDB](https://github.com/hydra-db/hydradb) 0.5.0. A two-hop SDK query materializes the archive neighborhood via Bolt. The ranker can follow a mention in either direction. It checks stored links against the original text and stops if any are missing. No question, original document pairing, decomposition or answer is available to extraction.
 
-## Credits
+[The ranker](poc/pairs.py) scores all passages with BGE small English v1.5 cosine similarity. Vector selects the best two distinct titles. Title matching adds 0.16 times the fraction of title terms present in the question. The graph keeps the first hit and adds 0.33 to linked records. The second dense search instead adds 0.55 times similarity to the first hit. Shuffling destinations dropped [both-title recovery](results/test-stress.json) to 14.04%. An ordinary inverted index can implement these same links. We measured the effect of following mentions, not an engine speed advantage.
 
-[ContractNLI](https://stanfordnlp.github.io/contract-nli/) by Koreeda and Manning, Hitachi America, Ltd., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The reader reformats spans and adds highlighting and predictions. [SelfGraph](https://github.com/hydra-db/selfgraph) and [HydraDB](https://github.com/hydra-db/hydradb) provide extraction, storage and traversal. This is a review aid. Counsel should verify each interpretation.
+### Interpretation and cost
+
+The corpus is unusually rich in connected articles. Even the added distractors are related Wikipedia excerpts. Matching both titles cannot prove either supporting fact. The graph can match homonyms and the reader can miss facts beyond its excerpt. [Overlapping windows](results/windows.json) raised dense retrieval from 467 to 469 complete title pairs. [Blind review notes](docs/poc-4-results.md) describe four disagreements with the key.
+
+[Warm retrieval](results/quiz-timing.json) adds roughly 7 ms per question with batched encoding and a materialized index. Model latency includes the network. Index construction, the local machine and offline graph loading are separate. Costs use [standard rates](https://developers.openai.com/api/docs/pricing/) of $8 input, $0.40 cached input and $40 output per million tokens. Identical prompts share receipts across arms, so the 2,301 distinct reader requests cost about $6.96. The table charges each method for all its questions independently.
+
+### Further checks
+
+- `make test` runs unit tests and JavaScript syntax checks. With Playwright and Chromium installed, run the import example then `node desk/smoke.cjs` for the interaction checks.
+- `make screens` reruns [the rejected date and finance pilots](docs/screening.md). `make proviso-replay` rebuilds [the original NDA prototype](docs/first-pass/README.md).
+- [Research brief](docs/brief.md), [candidate reviews](docs/candidates.md), [decision log](docs/decision-log.md), [product recommendation](docs/recommendation.md) and [recording script](docs/pitch.md).
+
+Data credit goes to Aizawa Lab at NII for [MoreHopQA](https://github.com/Alab-NII/morehopqa) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the [HotpotQA authors](https://hotpotqa.github.io/) and Wikipedia contributors. The local reader reformats source sentences, truncates excerpts and highlights matches. It retains original titles and full supplied passages.

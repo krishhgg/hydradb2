@@ -1,47 +1,57 @@
-# Submission drafts
+# Sourcepair recording and submission drafts
 
-## One line
+A clue about the film Brenda Brave needs two records. Vector search missed the director's biography.
 
-Proviso checks NDA claims and takes reviewers straight to the sentence that gives a clause its meaning.
+Sourcepair follows a name between articles and shows the quiz editor both excerpts before a clue goes live.
+
+## Recording plan
+
+Generate the cards with `.venv/bin/python -m poc.frames`. The selected illustration is verified row 947, phrased more simply for narration. The desk displays the original question.
+
+| Seconds | Show | Say |
+|---|---|---|
+| 0 to 12 | Film question and Vector RAG | A quiz editor needs a surname. One article names the director. The other search hit is about John Farrow. |
+| 12 to 30 | Choose Sourcepair and point to Daniel Bergman | Our extractor matches article titles inside the text. SelfGraph writes those mentions into HydraDB. Our ranker follows one stored link automatically, so the editor can inspect the biography. |
+| 30 to 40 | Select the link-off comparison, then return to the graph | Same reader, same two passages allowed. Without the link it misses the biography. |
+| 40 to 55 | Benchmark and source recovery | We pooled the official questions' source documents and added similar names. Exact answers rose from 35.1% to 57.1%. The second vector pass scored 41.0%. The separate 55.8% figure also requires both expected titles. |
+| 55 to 70 | Open a failure, flag it and export | A title match cannot verify the clue. The second editor makes the decision and keeps a source record. |
+
+## Cold reads
+
+Independent fresh sessions saw the four rendered cards only. Scores are qualitative simulations, not measured viewing times or feedback from event judges.
+
+| Round | Problem, method, evidence, limits out of five | Change |
+|---|---|---|
+| 1 | 3, 4, 5, 3 | Clarified that Brenda Brave is a film. Named the editor and separated title recovery from verification. |
+| 2 | 5, 4, 4, 4 | Clarified automatic traversal, renamed pooled retrieval and explained the second search. |
+| 3 | 5, 4, 4, 4 | Stop. Narrate which code creates the edge, distinguish archive size from question count, and show the actual desk. |
 
 ## Technical answer
 
-On all 2,091 questions in the official ContractNLI test split, Proviso answered 73.89% correctly against 60.35% for BGE vector RAG. Both used the same NDA, three spans and GPT-6.3 Astra at low effort. Estimated warm time was 1.45 versus 1.44 seconds per question. Inference cost was $0.00212 versus $0.00192 per question.
+We evaluated every verified MoreHopQA final question under a custom pooled protocol. Our 1,160 excerpts include 559 similar-title distractors. Both methods use the same BGE index, two excerpts, GPT-6.3 Astra at low effort and normalized exact match. Sourcepair scored 57.07%, versus 35.06% for vectors, 40.97% for a second dense search and 31.04% when we removed the mention links while retaining title matching. Mean API cost was $0.00314 versus $0.00304 per question and API latency was 1.45 versus 1.43 seconds. [Scores](../results/quiz.json) and [retrieval times](../results/quiz-timing.json) are separate.
 
-SelfGraph extracts issues, list items and their governing clauses. HydraDB stores those links and supplies the paths used to rank evidence. Most of the accuracy improvement came from the issue rules. Without the governing links, accuracy was 74.18%. A follow-up citation check showed why we kept them. Among 1,188 questions with evidence, the full graph produced 416 correct answers citing all required spans versus 373 without those links and 198 for vector search. Extra citations were allowed.
+A custom SelfGraph extractor records literal mentions with source offsets. HydraDB stores the graph. We read the archive neighborhood once, then follow links in either direction at query time. A plain mention index could reproduce these connections. We do not claim exclusive database performance, original leaderboard results, independent corroboration or production accuracy.
 
-## Buyer
+## Buyer answer
 
-Procurement counsel reviewing a queue of inbound NDAs needs to verify exceptions before approving a deal. A legal operations lead could pilot Proviso against a playbook and measure review time and missed exceptions. We have benchmark evidence. We have no evidence of willingness to pay yet.
+Commercial trivia publishers already pay writers and fact-check clues. The first buyer to test is the managing editor handling recurring packs. Sourcepair returns a decision record linking the draft to the passages behind it. A blind crossover with 40 real clues would measure verification time and unsupported approvals. We have no paid commitments.
 
-## Recording script
+## X draft
 
-1. Open NDA 6 on independent development. Ask whether a vendor can develop similar material independently.
-2. Click Vector RAG. It cannot establish the answer. Show what the three passages say.
-3. Switch to Graph. Select span 18, then 14. The first describes independent development. The second excludes the listed items from confidential information. Highlight that the reader cited both.
-4. Click Next graph miss and show how to verify a mistake. Then open Benchmark. Show accuracy, cost and latency. Explain the topic-only control and the citation result.
-5. Close with the buyer and invite a legal team to test a redacted NDA. Show make replay and make eval in the README.
+The question asks for the surname of a film director's mother. Search finds the movie and misses the biography.
 
-## X post
+I built Sourcepair with @hydra_db and SelfGraph to follow the director's name to the second source. Across 1,118 quiz questions, accuracy went from 35.1% to 57.1%.
 
-An NDA says "independently developed." Is that a restriction or an exception?
+## Article draft
 
-I built Proviso with @hydra_db and SelfGraph to follow the fragment back to the sentence that governs it.
+### The clue that needed a second source
 
-On 2,091 ContractNLI questions it scored 73.9% vs 60.4% for vector RAG. The most useful finding was in the citations.
+Brenda Brave is a Swedish film. Its entry names Daniel Bergman as director. The question asks for his mother's surname. Search returned a second article about John Farrow.
 
-## X article
+I built Sourcepair for the editor who has to catch that mistake. SelfGraph extracts an article title where it occurs in another text and stores the link in HydraDB. Following the name brings up the biography, where the editor can read Käbi Laretei alongside Ingmar Bergman.
 
-### What three retrieved paragraphs can leave out
+I used the verified MoreHopQA questions. The benchmark normally supplies both articles. I put the articles into one searchable archive and added 559 similar-title distractors. The same model got two excerpts in every run.
 
-I started with a vendor question. Can we develop something similar on our own? In NDA 6, the useful part of the answer starts four spans before the words "independently developed." Without the opening sentence, the list item has no clear legal effect.
+Vector retrieval answered 35.1% correctly. Running another dense search reached 41.0%. Following mentions reached 57.1%. When I kept title matching but removed the links, accuracy fell to 31.0%.
 
-Proviso asks SelfGraph to find the issue and connect the list item to the sentence that introduces it. It reads those paths from HydraDB. You can select either citation and see the surrounding agreement.
-
-I tested the same reader on the same documents with three passages per question. Over 123 NDAs, vector search got 1,262 answers right. Proviso got 1,545 right. The improvement cost about two hundredths of a cent per question.
-
-Then I removed the governing links. Accuracy went up by six answers. Most of the improvement over vector search came from recognizing legal topics. That left a question a reviewer would care about. Did the answer cite the whole rule?
-
-On the 1,188 questions with supporting evidence, I counted correct answers that cited every labeled passage, allowing extra citations. Vector search gave 198. Topic matching gave 373. Restoring the links gave 416. A reviewer still needs to read the contract. Proviso makes that check possible in one view.
-
-The next experiment is to measure how long reviewers spend verifying exceptions and what they miss. That takes real reviewers. The benchmark cannot tell me that.
+The graph also introduced 53 mistakes on questions vector search got right. That is why the editor can open the original excerpt, challenge a clue and send it back for a rewrite. The next test is whether an editorial team can verify real drafts faster without approving more wrong answers.

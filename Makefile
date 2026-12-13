@@ -1,4 +1,6 @@
 PY := .venv/bin/python
+export OPENBLAS_NUM_THREADS := 1
+.PHONY: proviso-replay proviso-eval
 .PHONY: setup test eval replay demo pilot
 
 setup:
@@ -8,24 +10,32 @@ setup:
 test:
 	$(PY) -m pytest -q tests.py
 	node --check web/app.js
+	node --check desk/app.js
 
 pilot:
 	$(PY) evidence.py dev 10
 
-eval: test
+proviso-eval: test
 	$(PY) evidence.py test 123
 	$(PY) judge.py test 123 5000 --ablate
 	$(PY) timing.py
 	$(PY) report.py
 	$(PY) build.py
 
-replay: test
+proviso-replay: test
 	$(PY) evidence.py test 123
 	$(PY) report.py 123 --replay
 	$(PY) build.py
 
 demo:
-	$(PY) build.py
+	$(PY) -m desk.build
+	$(PY) -m poc.frames
+
+eval: test quiz-eval
+	$(MAKE) demo
+
+replay: test quiz-replay
+	$(MAKE) demo
 
 .PHONY: screens
 screens:
