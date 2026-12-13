@@ -83,3 +83,56 @@ def test_every_filing_row_carries_its_header():
     rows = [("table_1", "2021  $50"), ("text_0", "commentary")]
     assert score("fin", data, rows, [0])
     assert not score("fin", data, rows, [1])
+
+
+def test_title_links_keep_source_spans_and_direction():
+    from poc.mentions import mentions
+
+    pages = [
+        ("Webb", "Launched atop ARIANE-5 in December."),
+        ("Ariane 5", "A rocket."),
+        ("Ari", "Unrelated"),
+    ]
+    offsets = mentions(pages)
+    assert offsets == {(0, 1): (14, 22)}
+    a, b = offsets[0, 1]
+    assert pages[0][1][a:b] == "ARIANE-5"
+
+
+def test_two_slots_never_repeat_a_title():
+    from poc.pairs import other_title
+
+    assert other_title([0, 1, 2], ["Repeat", "Repeat", "Another"]) == [0, 2]
+
+
+def test_retrieval_has_an_edge_off_control():
+    from poc.pairs import methods
+
+    ids = methods(
+        np.array([0.8, 0.7, 0.6]),
+        np.eye(3),
+        [set()] * 3,
+        ["A", "B", "C"],
+        "query",
+        {0: {2}},
+        {},
+    )
+    assert ids["vector"] == ids["title"] == ids["shuffle"] == [0, 1]
+    assert ids["graph"] == [0, 2]
+
+
+def test_no_answer_fields_reach_reader():
+    from poc.reader import calls
+
+    row = {
+        "question": "What happened?",
+        "answer": "DO NOT SHOW",
+        "previous_answer": "HIDDEN",
+    }
+    run = {
+        "docs": [["One", "text"], ["Two", "more"]],
+        "ranks": [{a: [0, 1] for a in ["vector", "graph", "second", "title"]}],
+    }
+    inputs = list(calls([row], run))
+    assert len(inputs) == 4 and len(set(i[2] for i in inputs)) == 1
+    assert all("DO NOT SHOW" not in t and "HIDDEN" not in t for *_, t in inputs)
