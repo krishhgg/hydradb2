@@ -4,6 +4,8 @@ A review desk for quiz editors. The draft asks for the surname of the mother of 
 
 ## Try it
 
+[Check your own clue](https://krishhgg.github.io/hydradb2/#new) · [Explore recorded comparisons](https://krishhgg.github.io/hydradb2/)
+
 Choose **New clue** and **Try example**, or type your own clue and proposed answer. Choose another starting article or follow a different mention to inspect the evidence. Save a decision and export the review. The browser uses keyword search over a fixed public archive and follows links exported from HydraDB. Your proposed answer highlights text and never selects sources. The **Review** tab shows recorded model comparisons. Only the benchmark runs the dense rankers and reader.
 
 ### Build locally
@@ -66,3 +68,7 @@ The corpus is unusually rich in connected articles. Even the added distractors a
 - [Research brief](docs/brief.md), [candidate reviews](docs/candidates.md), [decision log](docs/decision-log.md), [product recommendation](docs/recommendation.md) and [recording script](docs/pitch.md).
 
 Data credit goes to Aizawa Lab at NII for [MoreHopQA](https://github.com/Alab-NII/morehopqa) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the [HotpotQA authors](https://hotpotqa.github.io/) and Wikipedia contributors. The local reader reformats source sentences, truncates excerpts and highlights matches. It retains original titles and full supplied passages.
+
+## License
+
+Sourcepair code is available under the [MIT License](LICENSE). The datasets, Wikipedia passages and third-party dependencies retain their own licenses.
