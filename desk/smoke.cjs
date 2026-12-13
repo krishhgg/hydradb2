@@ -53,6 +53,22 @@ const fs = require("node:fs"),
         path: folder + "/stats" + width + ".png",
         fullPage: true,
       });
+      await p.click("#new");
+      await p.click("#example");
+      assert.match(await p.innerText("#path"), /Daniel Bergman/);
+      assert.equal(await p.innerText("#prediction"), "Laretei");
+      assert(await p.evaluate(() => document.body.scrollWidth <= innerWidth));
+      await p.fill("#proposal", "Different answer");
+      assert(!(await p.isVisible("#decision")));
+      await p.click("#compose .primary");
+      assert.equal(await p.innerText("#prediction"), "Different answer");
+      assert.match(await p.innerText("#path"), /Daniel Bergman/);
+      await p.fill("#draft", "zzznomatchzzz");
+      await p.click("#compose .primary");
+      assert.match(await p.innerText("#feedback"), /No match/);
+      assert(!(await p.isVisible("#decision")));
+      await p.click("#desk");
+      assert.equal(await p.innerText("#prediction"), "Laretei");
       await p.goto(pathToFileURL("Sourcepair-local.html").href);
       await p.selectOption("#verdict", { label: "Verified" });
       await p.click("#save");

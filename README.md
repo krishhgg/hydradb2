@@ -4,6 +4,10 @@ A review desk for quiz editors. The draft asks for the surname of the mother of 
 
 ## Try it
 
+Choose **New clue** and **Try example**, or type your own clue and proposed answer. Choose another starting article or follow a different mention to inspect the evidence. Save a decision and export the review. The browser uses keyword search over a fixed public archive and follows links exported from HydraDB. Your proposed answer highlights text and never selects sources. The **Review** tab shows recorded model comparisons. Only the benchmark runs the dense rankers and reader.
+
+### Build locally
+
 Start Docker and install uv, Git and Node 20 or later. Use a macOS or Linux shell in the repo root. The first run needs network access for dependencies, public datasets, the BGE model and the HydraDB image. It takes several minutes.
 
 ```sh
@@ -27,6 +31,8 @@ open Sourcepair-local.html
 Use a JSON array of 2 to 250 records with unique titles, text and HTTPS source URLs. The [example](desk/example.json) paraphrases public NASA and ESA materials and is separate from the evaluation. By default the tool shows evidence for manual review. Add `--send-excerpts` only when the question and both excerpts may be sent to OpenAI. This requests a new answer for the graph method only. The generated HTML includes all supplied texts. The local database persists under data/round2. Do not distribute a private archive.
 
 ## Reproduce the evaluation
+
+See the [benchmark harness](benchmark/) for the split audit, pipeline and rerun instructions. See the [technical walkthrough](docs/walkthrough.md) for the demo sequence.
 
 Configure OPENAI_API_KEY in the runtime or via Tokenstash. Run `make eval` in a fresh checkout for new model calls. That command runs the tests, rebuilds the development and verified indexes, evaluates the reader, runs the window and timing checks, and generates the desk and recording cards. It replaces the local results. Existing paid receipts in data/calls.jsonl resume interrupted runs. Recorded benchmark receipts are used only by `make replay`. Exact output and live timings can vary. Use a provider limit. The local ledger reserves estimated cost before each call and stops at $24.90 across runs in one checkout.
 

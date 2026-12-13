@@ -18,7 +18,8 @@ let i = DB.start,
   arm = "graph",
   visible = [],
   memory = {};
-const current = () => DB.items[i],
+let draft = null;
+const current = () => draft || DB.items[i],
   ids = () => current().ranking[arm];
 function recordKey() {
   return "sourcepair-v2/" + current().answers[arm].revision;
@@ -85,9 +86,11 @@ function render() {
     left = DB.docs[a],
     right = DB.docs[b];
   $("picker").value = String(i);
-  $("caption").textContent = DB.summary
-    ? "Clue " + (i + 1) + " of " + DB.items.length + " · Recorded review"
-    : "Imported clue · Private archive";
+  $("caption").textContent = draft
+    ? "Your draft · Manual review"
+    : DB.summary
+      ? "Clue " + (i + 1) + " of " + DB.items.length + " · Recorded review"
+      : "Imported clue · Private archive";
   $("clue").textContent = item.question;
   $("prediction").textContent =
     pred === "UNKNOWN"
@@ -95,14 +98,18 @@ function render() {
       : pred === "INCOMPLETE"
         ? "No answer"
         : pred;
-  $("comparison").textContent = DB.summary
-    ? "Answer key · " +
-      item.gold +
-      (item.answers[arm].exact ? "  ✓" : "  ·  Check manually")
-    : "No answer key supplied";
+  $("comparison").textContent = draft
+    ? "Supplied by you · Check both passages"
+    : DB.summary
+      ? "Answer key · " +
+        item.gold +
+        (item.answers[arm].exact ? "  ✓" : "  ·  Check manually")
+      : "No answer key supplied";
   $("switch").replaceChildren();
   $("switch").classList.toggle("compare", !!DB.summary);
+  $("switch").hidden = !!draft;
   for (const [k, label] of Object.entries(names)) {
+    if (draft) break;
     const btn = el($("switch"), "button", label, k === arm ? "on" : "");
     if (DB.summary) {
       const x = item.answers[k];
@@ -136,12 +143,15 @@ function render() {
   const f = edges.get(a + "/" + b),
     r = edges.get(b + "/" + a),
     linked = arm === "graph" && (f || r);
-  $("method").textContent = {
-    graph: "BGE + title match + stored mentions",
-    title: "Same ranking without mention links",
-    vector: "Two closest excerpts by meaning",
-    second: "Dense search repeated from the first hit",
-  }[arm];
+  $("pinned").hidden = !!draft;
+  $("method").textContent = draft
+    ? "Archive keywords + stored mentions"
+    : {
+        graph: "BGE + title match + stored mentions",
+        title: "Same ranking without mention links",
+        vector: "Two closest excerpts by meaning",
+        second: "Dense search repeated from the first hit",
+      }[arm];
   const path = $("path");
   path.replaceChildren();
   $("pinned").textContent =
@@ -263,7 +273,7 @@ $("export").onclick = () => {
   const x = current(),
     review = {
       question: x.question,
-      method: names[arm],
+      method: draft ? "Manual review using stored mentions" : names[arm],
       answer: x.answers[arm].pred,
       decision: $("verdict").value,
       notes: $("notes").value,
@@ -277,20 +287,155 @@ $("export").onclick = () => {
   );
   const link = document.createElement("a");
   link.href = url;
-  link.download = "sourcepair-" + (i + 1) + ".json";
+  link.download = draft
+    ? "sourcepair-draft.json"
+    : "sourcepair-" + (i + 1) + ".json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 };
-function tab(stats) {
-  $("workspace").hidden = stats;
-  $("stats").hidden = !stats;
-  $("desk").classList.toggle("on", !stats);
-  $("bench").classList.toggle("on", stats);
+function tab(id) {
+  for (const k of ["new", "desk", "bench"])
+    $(k).classList.toggle("on", k === id);
+  $("stats").hidden = id !== "bench";
+  $("compose").hidden = id !== "new";
+  $("workspace").hidden = id !== "desk" && !(id === "new" && draft);
+  $("filters").hidden = id !== "desk" || !DB.summary;
+  if (id === "desk") {
+    draft = null;
+    filter();
+  }
+  if (id === "new") $("draft").focus();
 }
-$("desk").onclick = () => tab(false);
-$("bench").onclick = () => tab(true);
+for (const id of ["new", "desk", "bench"]) $(id).onclick = () => tab(id);
+function neighbors(a) {
+  const links = new Set();
+  for (const [u, v] of DB.edges) {
+    if (u === a) links.add(v);
+    if (v === a) links.add(u);
+  }
+  return [...links].sort((u, v) => u - v);
+}
+function clearDraft() {
+  draft = null;
+  $("workspace").hidden = true;
+  $("feedback").textContent = "";
+}
+function resetLinks() {
+  clearDraft();
+  const choices = $("neighbor");
+  choices.replaceChildren();
+  if ($("anchor").value !== "") {
+    for (const j of neighbors(+$("anchor").value))
+      choices.add(new Option(DB.docs[j].title, j));
+  }
+  choices.disabled = !choices.length;
+  if (!choices.length) choices.add(new Option("No linked record", ""));
+}
+function findEvidence(e) {
+  e.preventDefault();
+  clearDraft();
+  const question = $("draft").value.trim(),
+    pred = $("proposal").value.trim();
+  const reject = (msg) => {
+    $("feedback").textContent = msg;
+  };
+  if (!question || !pred) return reject("Enter a clue and proposed answer.");
+  if ($("anchor").value === "") {
+    const terms = [
+      ...new Set(question.toLowerCase().match(/[\p{L}\p{N}]+/gu)),
+    ].filter(
+      (t) =>
+        t.length > 2 &&
+        ![
+          "the",
+          "and",
+          "was",
+          "who",
+          "what",
+          "which",
+          "from",
+          "where",
+          "when",
+          "whose",
+          "for",
+        ].includes(t),
+    );
+    const scores = DB.docs
+      .map(({ title, body }, j) => {
+        const name = title.toLowerCase(),
+          words = new Set(
+            (name + " " + body.toLowerCase()).match(/[\p{L}\p{N}]+/gu),
+          );
+        const score = terms.reduce((sum, t) => sum + (words.has(t) ? 1 : 0), 0);
+        return {
+          j,
+          score:
+            score +
+            (score && question.toLowerCase().includes(name)
+              ? name.length + 10
+              : 0),
+        };
+      })
+      .sort((a, b) => b.score - a.score);
+    if (!scores[0].score)
+      return reject(
+        "No match. Pick a starting article or try a different name.",
+      );
+    $("anchor").value = String(scores[0].j);
+    resetLinks();
+  }
+  if ($("neighbor").value === "")
+    return reject(
+      "This article has no stored mention. Choose another starting article.",
+    );
+  const pair = [+$("anchor").value, +$("neighbor").value];
+  draft = {
+    question,
+    ranking: { graph: pair },
+    answers: {
+      graph: {
+        pred,
+        revision: JSON.stringify([
+          question,
+          pred,
+          pair.map((j) => DB.docs[j].body),
+          pair,
+        ]),
+      },
+    },
+  };
+  arm = "graph";
+  $("workspace").hidden = false;
+  for (const child of $("workspace").children)
+    child.hidden = child.id === "filters";
+  $("feedback").textContent =
+    "Inspect the highlighted mention and check the proposed answer before signing off.";
+  render();
+}
+$("compose").onsubmit = findEvidence;
+$("anchor").onchange = resetLinks;
+$("neighbor").onchange = clearDraft;
+$("proposal").oninput = clearDraft;
+$("draft").oninput = () => {
+  $("anchor").value = "";
+  resetLinks();
+};
+$("example").onclick = () => {
+  $("draft").value =
+    "What was the surname of the mother of the director of Brenda Brave?";
+  $("proposal").value = "Laretei";
+  $("draft").oninput();
+  $("compose").requestSubmit();
+};
 const s = DB.summary;
 if (s) {
+  $("new").hidden = false;
+  $("anchor").add(new Option("Find the closest article", ""));
+  DB.docs.forEach((d, j) =>
+    $("anchor").add(new Option(d.title + " · " + (j + 1), j)),
+  );
+  resetLinks();
+  $("workspace").hidden = false;
   $("credit").innerHTML =
     'Recorded answers · <a href="https://huggingface.co/datasets/alabnii/morehopqa">MoreHopQA</a> and <a href="https://hotpotqa.github.io/">HotpotQA</a> · Wikipedia excerpts. Highlighting shows text matches. Check each claim independently.';
   $("stats").innerHTML =
@@ -313,3 +458,4 @@ if (s) {
     "Imported material · The local file includes the supplied source texts. Check the original pages before approving.";
 }
 filter();
+if (s && location.hash === "#new") tab("new");
