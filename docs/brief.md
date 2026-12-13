@@ -16,9 +16,9 @@ The event runs December 12 at 7:30 PM to December 14 at 7:30 PM PST. No separate
 | Beat vector RAG with identical text and LLM | Match prompts, passage limits, candidate corpus and model. Report accuracy, cost and latency per question |
 | Reproduce with `make eval` | Demonstrate a fresh run and distinguish it from a recorded replay |
 
-Engineering and go-to-market each count for half. Engineering asks whether a fair baseline loses, what the graph contributes and whether others can reproduce it. Commercial judging asks which professional needs the tool and why they would pay. There is one open industry challenge. No explicit disqualifier list, official checker, runtime restrictions, required language, hosting requirement, tie break or minimum improvement was found. Missing a stated requirement risks rejection. Do not import November's form or video rules.
+Engineering and go-to-market each count for half. Engineering asks whether a fair baseline loses, what the graph contributes and whether others can reproduce it. Commercial judging asks which professional needs the tool and why they would pay. There is one open industry challenge. The subsequent organizer announcement requires a usable deployed site, an open-source repository, a benchmark harness folder, a technical screen walkthrough with the entrant on camera and speaking in their own voice, and a separate social launch video. Gaming or overtuning leads to disqualification.
 
-The organizer lists $500, $250 and $150, plus $50 each for a SelfGraph OSS contribution and the best X article. Submission form, repo visibility, license, video length, team cap, finalist dates, tax forms, transfer of rights and prize claim terms are unknown. Prepare a runnable project, evaluation, short recording, buyer case and article. Only the entrant can authorize publication, posting or submission.
+The organizer lists $500, $250 and $150, plus $50 each for a SelfGraph OSS contribution and the best X article. Submission form, specific license, video length, team cap, finalist dates, tax forms, transfer of rights and prize claim terms are unknown. Prepare a runnable project, evaluation, short recording, buyer case and article. Only the entrant can authorize publication, posting or submission.
 
 ## People and sponsor evidence
 

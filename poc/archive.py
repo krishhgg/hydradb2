@@ -11,6 +11,10 @@ ROOT = Path("data/round2")
 HF = "https://huggingface.co/datasets/"
 MORE = HF + "alabnii/morehopqa/resolve/e839079eb8eb686ecf42c6d334a87964f1b90eef/data/"
 FILES = {
+    "official.parquet": (
+        MORE.removesuffix("data/") + "verified/test-00000-of-00001.parquet",
+        "07601e8faed2b67e151033f67980784f9a47d8289485378e98496d5ca28a7230",
+    ),
     "with.json": (
         MORE + "with_human_verification.json",
         "41b1c31af2546f005fd699148bc1ae68968349179941f0218ef7975596489f4a",

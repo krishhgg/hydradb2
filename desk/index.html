@@ -595,6 +595,63 @@
           border-radius: 0;
         }
       }
+      #compose {
+        margin-bottom: 20px;
+        background: white;
+        border: 1px solid var(--line);
+        padding: 20px;
+        border-radius: 10px;
+      }
+      #compose label {
+        display: grid;
+        gap: 5px;
+        font-weight: 600;
+        flex: 1;
+        min-width: 0;
+      }
+      #compose input,
+      #compose select {
+        font-weight: 400;
+        min-width: 0;
+        width: 100%;
+      }
+      #compose .actions {
+        align-items: end;
+        margin-bottom: 12px;
+      }
+      #compose label:first-child {
+        flex: 2;
+      }
+      #compose small {
+        display: block;
+        margin-top: 8px;
+      }
+      #compose #feedback {
+        color: var(--green);
+        font-weight: bold;
+      }
+      #compose h2 {
+        margin: 0 0 12px;
+      }
+      #clue,
+      #prediction {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 730px) {
+        #compose .actions {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+        header {
+          height: auto;
+          flex-wrap: wrap;
+          gap: 0 12px;
+          padding-top: 10px;
+        }
+        nav {
+          height: 44px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -613,12 +670,43 @@
         >Sourcepair
       </div>
       <nav>
+        <button id="new" hidden>New clue</button>
         <button id="desk" class="on">Review</button
         ><button id="bench">Benchmark</button>
       </nav>
       <small>Quiz editorial desk</small>
     </header>
     <main>
+      <form id="compose" hidden>
+        <h2>Check a draft against the archive</h2>
+        <div class="actions">
+          <label
+            >Your clue<input
+              id="draft"
+              maxlength="500"
+              required
+              placeholder="Include a film, person or place from the archive"
+          /></label>
+          <label
+            >Proposed answer<input
+              id="proposal"
+              required
+              maxlength="100"
+              placeholder="Your answer"
+          /></label>
+          <button class="primary">Find evidence</button>
+          <button id="example" type="button">Try example</button>
+        </div>
+        <div class="actions">
+          <label>Start from<select id="anchor"></select></label>
+          <label>Follow a mention<select id="neighbor"></select></label>
+        </div>
+        <small
+          >Search by title or keyword across 1,160 records. Your answer only
+          highlights matches. Drafts stay in this browser.</small
+        >
+        <small role="status" id="feedback"></small>
+      </form>
       <section id="workspace">
         <div id="filters" class="row">
           <div class="actions">
